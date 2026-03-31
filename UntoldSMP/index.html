@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UntoldSMP | Official Website</title>
+  <style>
+    /* CSS STYLING */
+    body { margin: 0; font-family: 'Segoe UI', Arial, sans-serif; background: #020617; color: white; text-align: center; line-height: 1.6; }
+    nav { background: #1e293b; padding: 15px; position: sticky; top: 0; z-index: 1000; display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
+    .nav-btn { background: #475569; color: white; border: none; padding: 10px 18px; border-radius: 5px; cursor: pointer; font-weight: bold; transition: 0.3s; }
+    .nav-btn:hover { background: #64748b; }
+    .section { padding: 40px 20px; max-width: 900px; margin: 0 auto; min-height: 80vh; }
+    .card { background: #1e293b; padding: 20px; margin: 20px auto; border-radius: 12px; max-width: 600px; border: 1px solid #334155; }
+    input, textarea, select { width: 100%; padding: 12px; margin: 10px 0 20px 0; background: #0f172a; border: 1px solid #334155; color: white; border-radius: 6px; box-sizing: border-box; font-size: 14px; }
+    .btn-primary { background: #3b82f6; color: white; border: none; padding: 12px 20px; border-radius: 6px; cursor: pointer; font-weight: bold; width: 100%; transition: 0.2s; }
+    .btn-primary:hover { background: #2563eb; transform: translateY(-2px); }
+    .requirement-note { background: rgba(239, 68, 68, 0.15); border-left: 5px solid #ef4444; padding: 15px; margin-bottom: 25px; text-align: left; font-size: 14px; }
+    .staff-img { border-radius: 50%; margin-bottom: 10px; background: #334155; border: 2px solid #3b82f6; }
+    .gallery-img { width: 250px; margin: 10px; border-radius: 10px; transition: 0.3s; border: 2px solid #1e293b; }
+    .gallery-img:hover { transform: scale(1.05); border-color: #3b82f6; }
+    .status-badge { padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: bold; text-transform: uppercase; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <button class="nav-btn" onclick="showSection('home')">Home</button>
+    <button class="nav-btn" onclick="showSection('about')">About Us</button>
+    <button class="nav-btn" onclick="showSection('staff')">Staff</button>
+    <button class="nav-btn" onclick="showSection('gallery')">Gallery</button>
+    <button class="nav-btn" onclick="showSection('events')">Events</button>
+    <button class="nav-btn" onclick="showSection('voting')">Voting</button>
+    <button class="nav-btn" onclick="showSection('shop')">Shop/Donate</button>
+    <button class="nav-btn" onclick="showSection('suggestions')">Suggestions</button>
+    <button class="nav-btn" onclick="showSection('contact')">Contact</button>
+    <button class="nav-btn" onclick="showSection('apply')">Apply</button>
+  </nav>
+
+  <div id="home" class="section">
+    <img src="logo.png" style="width:300px; max-width:90%; margin-top:20px;" alt="UntoldSMP Logo">
+    <h1>UntoldSMP</h1>
+    <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 15px;">
+      <div class="card" style="margin: 0; width: 280px;">Java: <strong>UntoldSMP-i34i.aternos.me</strong><br><button onclick="copyText('UntoldSMP-i34i.aternos.me')" style="margin-top:10px;">Copy IP</button></div>
+     <div class="card" style="margin: 0; width: 280px; padding: 15px; border: 1px solid #ccc; border-radius: 10px; font-family: sans-serif;">
+    <h3 style="margin-top: 0;">Bedrock Edition</h3>
+    
+    <div style="margin-bottom: 15px;">
+        <span style="display:block; font-size: 0.9em; color: #555;">Server Address:</span>
+        <strong>UntoldSMP-i34i.aternos.me</strong><br>
+        <button onclick="copyText('UntoldSMP-i34i.aternos.me')" style="margin-top:5px; cursor: pointer;">Copy Address</button>
+    </div>
+
+    <div>
+        <span style="display:block; font-size: 0.9em; color: #555;">Port:</span>
+        <strong>49757</strong><br>
+        <button onclick="copyText('49757')" style="margin-top:5px; cursor: pointer;">Copy Port</button>
+    </div>
+  </div> </div> <div id="status" style="margin-top: 20px;">Checking status...</div>
+
+</div> ```
+
+  <div id="events" class="section" style="display:none;">
+    <h1>📅 Server Events</h1>
+    
+    <div class="card" style="border-left: 5px solid #fbbf24;">
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <h2 style="margin: 0;">🌍 Season 2</h2>
+        <span class="status-badge" style="background: #fbbf24; color: #000;">Upcoming</span>
+      </div>
+      <p style="text-align: left; margin-top: 15px;">
+        <strong>Host:</strong> GHOSTEMPIRE7<br>
+        <strong>Winner:</strong> N/A<br>
+        <strong>Details:</strong> Get ready for the biggest update yet. New lands and custom items.
+      </p>
+    </div>
+
+    <div class="card" style="border-left: 5px solid #64748b; opacity: 0.8;">
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <h2 style="margin: 0;">🌍 Season 1</h2>
+        <span class="status-badge" style="background: #475569; color: #fff;">Past</span>
+      </div>
+      <p style="text-align: left; margin-top: 15px;">
+        <strong>Host:</strong> PokeMrAarav<br>
+        <strong>Winner:</strong> 🏆 Jeetgamerffmr<br>
+        <strong>Status:</strong> Successfully concluded.
+      </p>
+    </div>
+  </div>
+
+  <div id="shop" class="section" style="display:none;">
+    <h1>🛒 UntoldSMP Shop</h1>
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 15px;">
+      <div class="card" style="width: 200px; border: 1px solid #34d399; position: relative;">
+        <div style="background: #ef4444; color: white; font-size: 10px; padding: 2px 5px; position: absolute; top: -10px; left: 50%; transform: translateX(-50%); border-radius: 5px;">+5k BONUS</div>
+        <h3>Starter Pack</h3><p style="font-size: 1.1rem; font-weight: bold;">$55,000</p>
+        <p>Price: <strong>₹100</strong></p>
+        <button class="btn-primary" style="background: #34d399; color: #000;" onclick="openPayment('Starter Pack', '100')">Buy Now</button>
+      </div>
+      <div class="card" style="width: 200px; border: 1px solid #34d399;">
+        <h3>Pro Pack</h3><p style="font-size: 1.1rem; font-weight: bold;">$100,000</p>
+        <p>Price: <strong>₹250</strong></p>
+        <button class="btn-primary" style="background: #34d399; color: #000;" onclick="openPayment('Pro Pack', '250')">Buy Now</button>
+      </div>
+      <div class="card" style="width: 200px; border: 1px solid #34d399;">
+        <h3>Elite Pack</h3><p style="font-size: 1.1rem; font-weight: bold;">$250,000</p>
+        <p>Price: <strong>₹500</strong></p>
+        <button class="btn-primary" style="background: #34d399; color: #000;" onclick="openPayment('Elite Pack', '500')">Buy Now</button>
+      </div>
+      <div class="card" style="width: 200px; border: 1px solid #fbbf24;">
+        <h3 style="color: #fbbf24;">King Pack</h3><p style="font-size: 1.1rem; font-weight: bold;">$600,000</p>
+        <p>Price: <strong>₹1000</strong></p>
+        <button class="btn-primary" style="background: #fbbf24; color: #000;" onclick="openPayment('King Pack', '1000')">Buy Now</button>
+      </div>
+    </div>
+    <div class="card" style="max-width: 600px; border: 1px dashed #ef4444; margin-top: 30px;">
+        <h3>🎁 General Donation</h3>
+        <p>Help improve the server. Any amount is appreciated!</p>
+        <button class="btn-primary" style="background: #ef4444; width: auto; padding: 10px 30px;" onclick="openPayment('Donation', 'Any Amount')">Donate Now</button>
+    </div>
+  </div>
+
+  <div id="payment_portal" class="section" style="display:none;">
+    <button class="nav-btn" onclick="showSection('shop')">← Back to Shop</button>
+    <div class="card">
+        <h2 id="selected_item">Item: Loading...</h2>
+        <p id="selected_price" style="font-size: 1.5rem; color: #34d399;">Price: ₹0</p>
+        <hr style="border: 0; border-top: 1px solid #334155; margin: 20px 0;">
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;">
+            <div><h4>Scan to Pay</h4><img src="images/qr.png" width="180" style="border: 5px solid white; border-radius: 10px;"></div>
+            <div><h4>UPI ID</h4><code>pannuh506@oksbi</code><br><button onclick="copyText('pannuh506@oksbi')" style="margin-top:10px;">Copy ID</button></div>
+        </div>
+        <hr style="border: 0; border-top: 1px solid #334155; margin: 20px 0;">
+        <form method="POST" action="/.netlify/functions/send-to-discord">
+            <input type="hidden" name="type" value="PURCHASE"><input type="hidden" id="form_item_name" name="item_bought"><input type="hidden" id="form_item_price" name="amount_paid">
+            <label>Minecraft IGN:</label><input type="text" name="ign" placeholder="Your in-game name" required>
+            <label>GPay Reference / Message:</label><input type="text" name="ref" placeholder="Optional notes for staff">
+            <button type="submit" class="btn-primary" style="background: #22c55e;">I Have Paid - Notify Staff</button>
+        </form>
+    </div>
+  </div>
+
+  <div id="suggestions" class="section" style="display:none;">
+    <h1>💡 Player Suggestions</h1>
+    <div class="card" style="max-width: 800px; text-align: left;">
+      <div id="cusdis_thread" data-host="https://cusdis.com" data-app-id="REPLACE_WITH_YOUR_APP_ID" data-page-id="untoldsmp_suggestions" data-theme="dark"></div>
+      <script async defer src="https://cusdis.com/js/cusdis.es.js"></script>
+    </div>
+  </div>
+
+  <div id="contact" class="section" style="display:none;">
+    <h1>📞 Contact Us</h1>
+    <div class="card">
+      <p>Need support or have a partnership inquiry?</p>
+      <a href="https://discord.gg/DU5U5RKXzd" target="_blank"><button class="btn-primary">Join our Discord Support</button></a>
+    </div>
+  </div>
+
+  <div id="apply" class="section" style="display:none;">
+    <h1>🛡️ Admin Recruitment</h1>
+    <div class="card" style="text-align: left;">
+      <div class="requirement-note"><strong>⚠️ Note:</strong> You must have played on the server for at least 2 months to apply.</div>
+      <form method="POST" action="/.netlify/functions/send-to-discord">
+        <input type="hidden" name="type" value="APPLICATION">
+        <label>Minecraft IGN:</label><input type="text" name="ign" required>
+        <label>Discord Username:</label><input type="text" name="discord" required>
+        <label>Why do you want to join the staff?</label><textarea name="reason" rows="4" required></textarea>
+        <button type="submit" class="btn-primary">Submit Application</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="voting" class="section" style="display:none;">
+    <h1>🗳️ Community Vote</h1>
+    <div class="poll-container">
+        <iframe title="StrawPoll" src="https://strawpoll.com/embed/XOgOVqY8an3" style="width: 100%; height: 650px; border: none;" allowfullscreen allowtransparency></iframe>
+    </div>
+  </div>
+
+  <div id="about" class="section" style="display:none;">
+    <h1>📖 About UntoldSMP</h1>
+    <div class="card" style="text-align: left;">
+      <h2 style="color: #3b82f6;">Welcome to UntoldSMP</h2>
+      <p>UNTOLD SMP is not just a Minecraft server — it’s a story-driven world where every player becomes part of something bigger. From intense PvP events to unexpected twists, betrayals, and alliances, every moment here creates a unique experience.
+
+Built with passion and vision, UNTOLD SMP is managed by a dedicated owner and developer team focused on creating high-quality gameplay, fair rules, and engaging content for both players and creators.
+
+Our goal is to build a powerful community where creativity, competition, and storytelling come together. Whether you're here to fight, explore, or create content, UNTOLD SMP offers a platform where your journey truly matters.
+
+This is more than just a server… this is UNTOLD.</p>
+      <div class="requirement-note" style="border-left: 5px solid #3b82f6; background: rgba(59, 130, 246, 0.1);">
+        <strong>Note:</strong> We are always looking for feedback to make the server better. Join our Discord to stay updated!
+      </div>
+    </div>
+  </div>
+
+  <div id="staff" class="section" style="display:none;">
+    <h1>👑 UntoldSMP Staff Team</h1>
+    
+    <h2 style="color: #fbbf24; margin-top: 30px;">Management & Development</h2>
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 40px;">
+      <div>
+        <h3>Owner</h3>
+        <img src="images/owner.png" width="100" class="staff-img" alt="Owner">
+        <p>JeetGamerFFMR</p>
+      </div>
+      <div>
+        <h3>Developer</h3>
+        <img src="images/dev.png" width="100" class="staff-img" alt="Developer">
+        <p>UniqueGamers</p>
+      </div>
+      <div>
+        <h3>Co-Owner</h3>
+        <img src="images/coowner.png" width="100" class="staff-img" alt="Co-Owner">
+        <p>PokeMrAarav</p>
+      </div>
+    </div>
+
+    <h2 style="color: #3b82f6; margin-top: 50px;">Server Administrators</h2>
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px;">
+      <div>
+        <h3>Admin</h3>
+        <img src="images/admin1.png" width="85" class="staff-img" alt="Admin">
+        <p>GHOSTEMPIRE7</p>
+      </div>
+      <div>
+        <h3>Admin</h3>
+        <img src="images/admin2.png" width="85" class="staff-img" alt="Admin">
+        <p>BALLRAM PANNU</p>
+      </div>
+      <div>
+        <h3>Admin</h3>
+        <img src="images/admin3.png" width="85" class="staff-img" alt="Admin">
+        <p>AdminName3</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="gallery" class="section" style="display:none;">
+    <h1>🖼️ Gallery</h1>
+    <img src="gallery/img1.png" class="gallery-img"><img src="gallery/img2.png" class="gallery-img">
+  </div>
+
+  <script>
+    function showSection(sectionId) {
+      const allSections = ['home','about', 'staff', 'gallery', 'events', 'voting', 'shop', 'suggestions', 'contact', 'apply', 'payment_portal'];
+      allSections.forEach(id => { 
+        const el = document.getElementById(id);
+        if (el) el.style.display = "none"; 
+      });
+      document.getElementById(sectionId).style.display = "block";
+      window.scrollTo(0, 0);
+    }
+    function openPayment(itemName, price) {
+      document.getElementById('selected_item').innerText = "Item: " + itemName;
+      document.getElementById('selected_price').innerText = "Price: ₹" + price;
+      document.getElementById('form_item_name').value = itemName;
+      document.getElementById('form_item_price').value = "₹" + price;
+      showSection('payment_portal');
+    }
+    function copyText(text) { navigator.clipboard.writeText(text); alert("Copied: " + text); }
+    function checkStatus() {
+      fetch("https://api.mcsrvstat.us/2/play.untoldsmp.com").then(res => res.json()).then(data => {
+        const s = document.getElementById("status");
+        if (data.online) { s.innerHTML = `<span style="color: #22c55e;">🟢 Online</span> — ${data.players.online} Players`; }
+        else { s.innerHTML = `<span style="color: #ef4444;">🔴 Offline</span>`; }
+      });
+    }
+    checkStatus(); setInterval(checkStatus, 30000);
+  </script>
+</body>
+</html>
